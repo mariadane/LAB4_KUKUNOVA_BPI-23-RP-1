@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Список для чтения</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<main class="card">
+  <header><p class="eyebrow">ПРАКТИЧЕСКАЯ РАБОТА 4 Выполнила Кукунова Мария</p><h1>Список для чтения</h1><p class="subtitle">Сохраняйте книги и отмечайте прочитанное.</p></header>
+  <div id="warnings" role="alert" hidden></div>
+  <form id="book-form" novalidate>
+    <label for="title">Название книги</label>
+    <div class="input-row"><input id="title" name="title" autocomplete="off" placeholder="Например, Мастер и Маргарита" aria-describedby="input-error"><button type="submit">Добавить</button></div>
+    <p id="input-error" class="error" role="alert"></p>
+  </form>
+  <nav class="filters" aria-label="Фильтры списка">
+    <button type="button" data-filter="all">Все</button>
+    <button type="button" data-filter="unread">К прочтению</button>
+    <button type="button" data-filter="read">Прочитано</button>
+  </nav>
+  <p id="counter" class="subtitle" aria-live="polite"></p>
+  <ul id="book-list" aria-label="Книги"></ul>
+  <p id="empty" class="empty" hidden></p>
+  <footer>Список и фильтр сохраняются постоянно, черновик — в текущей вкладке.</footer>
+</main>
+</body>
+</html>
